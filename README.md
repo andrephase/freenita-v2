@@ -10,4 +10,6 @@ The project is completely open regarding redistribution and usage of its content
 
 The project contains no malware, password stealers, or Trojans. However, I still recommend reviewing the entire codebase yourself to ensure you're comfortable with it before running anything.
 
+discord.gg/Cyberlarp 
+
 ![Logo do projeto](freenita.png)
